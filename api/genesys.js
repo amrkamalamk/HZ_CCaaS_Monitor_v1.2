@@ -1,0 +1,1 @@
+// This file is removed to resolve routing conflicts with api/genesys.ts
